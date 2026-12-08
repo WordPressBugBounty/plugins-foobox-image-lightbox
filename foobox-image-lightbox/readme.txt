@@ -4,8 +4,8 @@ Donate link: https://fooplugins.com
 Tags: lightbox,modal,popup,images,gallery
 Requires at least: 5.8
 Requires PHP: 5.4
-Tested up to: 7.1
-Stable tag: 2.8.8
+Tested up to: 7.2
+Stable tag: 2.8.9
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -78,7 +78,6 @@ You can try the PRO version for free for 7 days.
 *	WooCommerce product images (Works with WooCommerce v3+)
 *	JetPack Tiled Gallery
 *	AutOptimize
-*	[WP Plugin Info Card](https://wordpress.org/plugins/wp-plugin-info-card/)
 
 Check out the [full feature comparison](https://fooplugins.com/foobox-feature-comparison/?utm_source=fooboxfreeplugin&utm_medium=fooboxcomparelink&utm_campaign=foobox_free_wprepo).
 
@@ -198,6 +197,11 @@ There is a setting to try and disable hard coded lightboxes, but this is not a s
 2. Phone example
 
 == Changelog ==
+
+= 2.8.9 =
+* Updated 07 Dec 2026
+* Fixed shifting gallery controls during swipes on Android Firefox. Tall images can scroll vertically while still supporting horizontal swipes when there is no horizontal overflow.
+* Fixed a PHP warning when a Freemius site record has no plan ID.
 
 = 2.8.8 =
 * Updated 07 Nov 2026
